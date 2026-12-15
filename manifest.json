@@ -1,0 +1,32 @@
+{
+  "id": "/tag-antiokia-bomba2/",
+  "name": "TAG ANTIOKIA",
+  "short_name": "TAG ANTIOKIA",
+  "description": "Mfumo wa Kanisa la TAG Antiokia Christian Centre – Bomba 2",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#7f1d1d",
+  "theme_color": "#7f1d1d",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
